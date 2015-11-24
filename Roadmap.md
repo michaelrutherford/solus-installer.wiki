@@ -1,4 +1,3 @@
-# Roadmap
 * General
   * Detect if device is a laptop early and warn user if not plugged into power
   * Help option with live help (opens hexchat and joins #Solus)
